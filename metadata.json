@@ -1,0 +1,6 @@
+{
+  "name": "Simple E-Commerce",
+  "description": "A mini e-commerce application in Bengali featuring a beautiful product catalog, add-to-cart, seamless checkout, interactive payment gateway simulation, and detailed digital invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
